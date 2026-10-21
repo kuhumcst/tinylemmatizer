@@ -7,7 +7,7 @@ name = "cstlempy"
 version = "0.1.0"
 description = "Small, fast lemmatizer that uses the same rules ('flexrules') as CSTlemma"
 readme = "README.md"
-license = "GPL-2.0-only"
+license = "GPL-2.0-or-later"
 license-files = ["LICENSE"]
 authors = [{ name = "Bart Jongejan" }]
 requires-python = ">=3.9"
